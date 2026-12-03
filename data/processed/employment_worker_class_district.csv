@@ -1,0 +1,132 @@
+Province,Division,District,employers_pct_total,employers_pct_male,employers_pct_female,own_account_workers_pct_total,own_account_workers_pct_male,own_account_workers_pct_female,contributing_family_workers_pct_total,contributing_family_workers_pct_male,contributing_family_workers_pct_female,employees_pct_total,employees_pct_male,employees_pct_female
+Balochistan,Kalat Division,Kalat,0.3,0.3,,37.0,37.7,20.7,21.8,20.8,46.4,40.9,41.2,32.9
+Balochistan,Kalat Division,Khuzdar,0.5,0.6,,43.4,45.3,1.1,13.8,12.2,49.5,42.3,41.9,49.3
+Balochistan,Kalat Division,Mastung,0.6,0.7,,33.5,35.3,16.0,16.4,11.3,64.2,49.5,52.7,19.8
+Balochistan,Makran Division,Awaran,0.2,0.2,,32.7,33.7,,20.9,19.2,72.9,46.3,46.9,27.1
+Balochistan,Makran Division,Gwadar,2.3,2.4,,28.8,30.1,5.8,4.1,1.2,56.3,64.8,66.3,37.8
+Balochistan,Makran Division,Kech/Turbat,1.7,1.8,,39.8,43.1,3.3,14.9,13.6,28.7,43.7,41.5,68.0
+Balochistan,Makran Division,Kharan,3.0,3.1,,38.3,38.9,25.3,17.3,15.3,61.7,41.4,42.7,13.0
+Balochistan,Makran Division,Lasbela,0.7,0.7,,38.9,39.6,9.8,5.1,3.4,81.0,55.3,56.3,9.2
+Balochistan,Makran Division,Panjgur,1.3,1.4,,27.8,29.6,9.7,9.1,7.0,29.2,61.9,62.0,61.1
+Balochistan,Makran Division,Sikandar Abad,0.4,0.4,,35.7,38.4,6.5,15.8,11.8,59.9,48.1,49.4,33.6
+Balochistan,Makran Division,Washuk,1.1,1.2,,31.8,34.0,,11.3,8.5,53.2,55.7,56.3,46.8
+Balochistan,Naseerabad Division,Jaffarabad,0.4,0.7,,36.8,55.6,,39.0,14.8,86.6,23.7,29.0,13.4
+Balochistan,Naseerabad Division,Jhal Magsi,0.3,0.3,,56.1,62.6,10.1,19.5,11.2,77.7,24.2,25.9,12.1
+Balochistan,Naseerabad Division,Kachhi/Bolan,2.5,2.6,,33.6,35.6,2.9,20.5,17.1,72.6,43.4,44.6,24.5
+Balochistan,Naseerabad Division,Nasirabad,0.1,0.1,,43.3,66.0,0.3,45.1,16.2,99.7,11.6,17.7,
+Balochistan,Naseerabad Division,Sohbatpur,,,,35.5,63.4,,51.7,16.5,96.6,12.7,20.1,3.4
+Balochistan,Quetta Division,Chagai,0.2,0.2,,36.7,38.7,,8.3,3.8,86.6,54.8,57.2,13.4
+Balochistan,Quetta Division,Dera Bugti,0.5,0.8,,33.8,54.6,,56.7,31.0,98.4,9.1,13.6,1.6
+Balochistan,Quetta Division,Harnai,0.6,0.6,,36.6,38.7,,17.9,15.1,65.2,45.0,45.5,34.8
+Balochistan,Quetta Division,Killa Abdullah,0.3,0.3,,40.2,41.2,14.4,16.0,14.5,57.4,43.5,44.1,28.2
+Balochistan,Quetta Division,Kohlu,0.2,0.4,,24.5,40.0,0.8,43.2,21.8,75.9,32.0,37.7,23.3
+Balochistan,Quetta Division,Loralai,0.2,0.2,,34.9,41.6,,28.8,19.7,76.5,36.1,38.6,23.5
+Balochistan,Quetta Division,Nushki,0.6,0.6,,39.8,41.4,,8.6,6.7,57.7,50.9,51.2,42.3
+Balochistan,Quetta Division,Pishin,4.9,5.4,,34.9,38.4,0.8,8.5,5.6,36.8,51.7,50.6,62.4
+Balochistan,Quetta Division,Quetta,1.9,2.0,,30.2,31.4,13.0,9.2,7.7,31.0,58.7,58.9,56.0
+Balochistan,Quetta Division,Sibi,0.1,0.1,,43.7,48.3,1.6,14.2,9.9,52.8,42.1,41.7,45.6
+Balochistan,Quetta Division,Ziarat,0.1,0.1,,39.8,41.0,12.6,17.0,14.8,70.7,43.0,44.1,16.7
+Balochistan,Zhob Division,Barkhan,0.3,0.5,,27.6,44.7,0.9,52.7,33.2,83.3,19.3,21.5,15.8
+Balochistan,Zhob Division,Duki,0.3,0.3,,43.0,44.4,,26.9,25.0,85.1,29.7,30.2,14.9
+Balochistan,Zhob Division,Killa Saifullah,0.6,0.7,,43.8,45.4,,22.2,20.5,65.4,33.4,33.4,34.6
+Balochistan,Zhob Division,Musakhel,,,,39.2,46.1,1.0,34.0,23.4,93.0,26.7,30.5,6.0
+Balochistan,Zhob Division,Sherani,0.2,0.3,,46.1,47.8,,15.8,13.6,74.6,37.9,38.4,25.4
+Balochistan,Zhob Division,Zhob,0.8,0.9,,42.2,43.7,15.7,10.7,8.2,54.1,46.3,47.2,30.2
+Khyber Pakhtunkhwa,Bannu Division,Bannu,2.3,2.4,1.5,45.8,46.7,40.9,15.8,9.5,48.3,36.2,41.3,9.3
+Khyber Pakhtunkhwa,Bannu Division,Lakki Marwat,0.8,1.0,,36.6,39.4,23.1,21.3,11.8,69.0,41.2,47.9,7.9
+Khyber Pakhtunkhwa,Bannu Division,North Waziristan,0.9,1.7,,37.4,41.4,31.9,35.3,16.9,59.9,26.4,40.0,8.2
+Khyber Pakhtunkhwa,Dera Ismail Khan Division,Dera Ismail Khan,1.0,1.1,,32.3,33.7,19.9,14.9,12.0,39.5,51.9,53.2,40.6
+Khyber Pakhtunkhwa,Dera Ismail Khan Division,South Waziristan,1.0,1.0,,33.6,34.8,4.0,10.1,8.4,56.2,55.3,55.9,39.8
+Khyber Pakhtunkhwa,Dera Ismail Khan Division,Tank,1.0,1.0,,28.7,29.0,5.8,12.5,12.7,,57.8,57.3,94.2
+Khyber Pakhtunkhwa,Hazara Division,Abbottabad,2.0,2.5,,42.7,40.7,50.2,10.6,6.6,25.6,44.7,50.1,24.2
+Khyber Pakhtunkhwa,Hazara Division,Batagram,0.7,1.1,,36.9,43.3,26.4,32.0,9.1,69.7,30.4,46.5,3.8
+Khyber Pakhtunkhwa,Hazara Division,Haripur,1.0,1.3,0.3,36.5,37.9,32.1,16.4,7.9,44.0,46.1,53.0,23.5
+Khyber Pakhtunkhwa,Hazara Division,Kohistan,0.5,0.7,,38.9,48.5,15.8,31.0,10.4,80.3,29.7,40.4,3.9
+Khyber Pakhtunkhwa,Hazara Division,Mansehra,0.9,1.2,,40.7,44.1,31.4,21.3,10.6,51.0,37.1,44.1,17.6
+Khyber Pakhtunkhwa,Hazara Division,Torghar,0.4,0.8,,37.5,41.5,33.8,36.8,7.1,65.1,25.3,50.7,1.2
+Khyber Pakhtunkhwa,Kohat Division,Hangu,2.7,3.0,,40.4,37.3,66.0,14.2,14.1,14.4,42.8,45.6,19.6
+Khyber Pakhtunkhwa,Kohat Division,Karak,1.8,2.2,0.5,41.8,39.8,49.2,10.8,5.0,33.3,45.6,53.0,17.0
+Khyber Pakhtunkhwa,Kohat Division,Kohat,2.4,2.7,,41.0,39.6,52.5,9.6,8.3,20.1,47.0,49.4,27.4
+Khyber Pakhtunkhwa,Kohat Division,Kurram,0.7,0.9,,47.8,45.0,54.9,15.6,12.2,24.3,36.0,41.9,20.8
+Khyber Pakhtunkhwa,Kohat Division,Orakzai,0.5,0.6,,51.2,47.4,64.4,15.3,10.2,33.0,33.1,41.9,2.6
+Khyber Pakhtunkhwa,Malakand Division,Bajaur,1.0,1.2,,44.7,47.5,26.0,15.4,7.6,67.6,38.8,43.7,6.3
+Khyber Pakhtunkhwa,Malakand Division,Buner,1.3,1.4,,39.2,39.7,30.1,11.2,9.4,42.3,48.3,49.5,27.6
+Khyber Pakhtunkhwa,Malakand Division,Chitral,0.2,0.2,,29.7,31.1,8.0,2.6,2.7,1.6,67.6,66.1,90.4
+Khyber Pakhtunkhwa,Malakand Division,Lower Dir,1.1,1.2,,35.5,36.6,8.7,5.1,4.7,13.7,58.2,57.5,77.6
+Khyber Pakhtunkhwa,Malakand Division,Malakand,1.6,1.8,,39.6,41.4,20.5,12.4,9.2,44.8,46.4,47.6,34.7
+Khyber Pakhtunkhwa,Malakand Division,Shangla,0.9,0.9,,32.6,33.1,11.9,6.7,6.3,22.4,59.9,59.7,65.7
+Khyber Pakhtunkhwa,Malakand Division,Swat,0.6,0.9,,41.0,47.3,22.6,24.0,14.9,50.4,34.4,36.9,27.0
+Khyber Pakhtunkhwa,Malakand Division,Upper Dir,0.1,0.1,,38.9,39.5,30.4,9.5,7.3,39.8,51.5,53.0,29.8
+Khyber Pakhtunkhwa,Mardan Division,Mardan,0.7,0.9,,43.3,46.8,33.3,24.6,16.9,47.1,31.4,35.5,19.7
+Khyber Pakhtunkhwa,Mardan Division,Swabi,1.6,1.7,,43.7,45.2,25.8,19.0,16.3,51.1,35.8,36.8,23.0
+Khyber Pakhtunkhwa,Peshawar Division,Charsadda,1.0,1.2,,40.8,44.3,23.4,21.6,14.7,55.8,36.6,39.8,20.8
+Khyber Pakhtunkhwa,Peshawar Division,Khyber,0.6,0.6,,41.9,39.4,62.0,10.1,8.1,26.2,47.4,51.9,11.8
+Khyber Pakhtunkhwa,Peshawar Division,Mohmand,0.6,0.8,,47.3,44.1,59.5,16.2,11.8,32.8,35.8,43.2,7.7
+Khyber Pakhtunkhwa,Peshawar Division,Nowshera,1.8,1.9,,34.1,34.4,26.4,8.4,8.3,10.8,55.7,55.4,62.8
+Khyber Pakhtunkhwa,Peshawar Division,Peshawar,1.8,2.3,,34.1,35.8,27.9,19.9,13.9,41.0,44.3,48.0,31.0
+Punjab,Bahawalpur Division,Bahawalnagar,0.4,0.5,,41.8,47.7,19.8,25.6,17.1,57.4,32.2,34.7,22.8
+Punjab,Bahawalpur Division,Bahawalpur,0.5,0.7,0.1,38.9,46.3,25.8,25.4,12.9,47.7,35.2,40.2,26.3
+Punjab,Bahawalpur Division,Rahim Yar Khan,0.3,0.4,0.1,33.2,40.8,18.3,29.9,12.1,64.7,36.6,46.7,16.9
+Punjab,Capital Territory,Islamabad,4.1,4.9,0.8,23.0,25.6,13.3,13.2,5.3,43.1,59.7,64.2,42.7
+Punjab,D.G.Khan Division,Dera Ghazi Khan,0.3,0.3,0.1,35.1,46.5,14.2,33.5,12.2,72.9,31.1,41.0,12.9
+Punjab,D.G.Khan Division,Layyah,0.6,0.9,,35.3,43.3,15.8,28.4,10.8,71.0,35.7,45.0,13.2
+Punjab,D.G.Khan Division,Muzaffargarh,0.4,0.6,,37.5,44.0,25.3,29.9,11.9,63.7,32.2,43.5,11.0
+Punjab,D.G.Khan Division,Rajanpur,0.5,0.8,,34.8,51.0,5.4,41.6,17.9,84.8,23.0,30.3,9.8
+Punjab,Faisalabad Division,Chiniot,1.0,1.3,,39.7,47.6,18.9,26.9,14.7,58.9,32.4,36.4,22.2
+Punjab,Faisalabad Division,Faisalabad,2.2,2.9,0.1,30.8,35.4,16.2,22.1,11.7,55.4,44.9,50.1,28.3
+Punjab,Faisalabad Division,Jhang,0.4,0.6,,38.1,45.0,21.0,30.5,15.1,68.7,31.0,39.3,10.3
+Punjab,Faisalabad Division,Toba Tek Singh,0.7,0.9,,39.3,45.4,19.6,26.5,15.6,61.4,33.5,38.1,19.0
+Punjab,Gujranwala Division,Gujranwala,2.8,3.5,,34.5,39.2,14.0,16.6,10.0,45.9,46.0,47.3,40.0
+Punjab,Gujranwala Division,Gujrat,2.4,3.1,0.2,37.0,44.1,14.9,21.4,10.9,54.3,39.2,41.9,30.6
+Punjab,Gujranwala Division,Hafizabad,1.1,1.4,,36.1,42.1,11.7,19.1,11.9,48.0,43.7,44.5,40.3
+Punjab,Gujranwala Division,Mandi Bahauddin,0.7,0.7,0.4,38.4,44.4,16.9,19.7,12.0,47.1,41.3,42.9,35.6
+Punjab,Gujranwala Division,Narowal,0.5,0.7,0.2,42.7,51.1,23.4,25.2,14.3,50.3,31.6,33.9,26.2
+Punjab,Gujranwala Division,Sialkot,0.8,1.1,,33.6,39.8,16.4,21.4,11.0,50.3,44.2,48.1,33.4
+Punjab,Lahore Division,Kasur,1.2,1.6,0.1,34.1,38.5,19.2,19.4,9.3,53.3,45.3,50.6,27.3
+Punjab,Lahore Division,Lahore,4.1,4.8,,27.7,29.1,19.2,7.5,6.9,11.1,60.7,59.2,69.7
+Punjab,Lahore Division,Nankana,1.6,1.9,0.3,34.7,38.7,20.5,18.7,10.5,47.0,45.1,48.8,32.2
+Punjab,Lahore Division,Sheikhupura,2.0,2.3,0.5,33.0,36.2,19.8,16.6,9.5,45.4,48.4,51.9,34.3
+Punjab,Multan Division,Khanewal,0.6,0.9,,40.0,51.6,21.8,32.2,13.1,62.0,27.3,34.4,16.2
+Punjab,Multan Division,Lodhran,0.4,0.6,0.1,34.6,42.7,17.1,24.5,10.5,54.9,40.5,46.2,27.9
+Punjab,Multan Division,Multan,1.0,1.5,,37.1,41.4,27.8,21.4,9.4,47.1,40.5,47.7,25.2
+Punjab,Multan Division,Vehari,0.5,0.8,,40.4,50.1,22.7,27.9,11.8,57.3,31.2,37.3,20.1
+Punjab,Rawalpindi Division,Attock,1.9,2.8,,36.1,40.9,25.9,28.2,12.5,62.1,33.8,43.8,12.0
+Punjab,Rawalpindi Division,Chakwal,1.4,1.8,0.4,35.8,43.9,18.6,29.1,10.7,68.0,33.8,43.6,13.0
+Punjab,Rawalpindi Division,Jhelum,2.2,3.0,0.2,36.5,43.1,18.8,22.5,8.7,59.9,38.7,45.2,21.1
+Punjab,Rawalpindi Division,Rawalpindi,2.6,3.5,0.2,31.0,36.3,16.9,18.9,7.4,50.0,47.5,52.9,32.9
+Punjab,Sahiwal Division,Okara,0.7,0.9,,39.7,50.1,14.4,26.7,11.8,63.2,32.9,37.2,22.4
+Punjab,Sahiwal Division,Pakpattan,0.7,0.9,0.1,38.1,45.2,17.0,20.5,10.2,51.2,40.7,43.7,31.7
+Punjab,Sahiwal Division,Sahiwal,1.1,1.5,,38.9,45.5,21.5,22.2,11.6,49.9,37.8,41.4,28.6
+Punjab,Sargodha Division,Bhakkar,0.1,0.2,,41.8,50.9,24.4,30.0,10.7,67.0,28.1,38.3,8.6
+Punjab,Sargodha Division,Khushab,0.5,0.6,,40.2,49.3,14.6,26.0,11.8,66.0,33.3,38.3,19.4
+Punjab,Sargodha Division,Mianwali,0.4,0.6,0.2,41.0,46.0,32.5,26.5,10.4,53.7,32.1,43.0,13.6
+Punjab,Sargodha Division,Sargodha,1.9,2.7,,34.8,41.7,16.4,26.2,13.9,59.3,37.0,41.8,24.3
+Sindh,Badin Division,Badin,0.1,0.1,,46.6,56.8,8.7,22.4,10.2,67.5,31.0,32.9,23.8
+Sindh,Banbhore Division,Thatta,1.2,1.5,,30.7,33.0,17.6,13.5,4.5,63.9,54.5,61.0,18.5
+Sindh,Hyderabad Division,Dadu,0.9,1.0,,43.3,46.7,7.3,11.7,6.9,62.1,44.1,45.4,30.6
+Sindh,Hyderabad Division,Hyderabad,1.3,1.5,,33.0,34.3,21.5,11.3,9.1,30.8,54.4,55.1,47.7
+Sindh,Hyderabad Division,Jamshoro,0.4,0.4,0.2,40.2,44.0,18.7,20.7,15.4,50.5,38.7,40.2,30.6
+Sindh,Hyderabad Division,Matiari,0.1,0.2,,36.2,42.5,12.9,14.5,6.3,44.9,49.2,51.0,42.2
+Sindh,Hyderabad Division,Sujawal,0.2,0.3,,27.7,29.3,15.9,11.9,5.7,57.3,60.2,64.8,26.8
+Sindh,Hyderabad Division,Tando Allahyar,0.1,0.2,,35.0,43.1,5.6,22.5,13.1,56.6,42.4,43.6,37.8
+Sindh,Hyderabad Division,Tando Mohammad Khan,,,,35.9,41.0,12.2,12.0,4.7,46.3,52.1,54.4,41.5
+Sindh,Karachi Division,Karachi Central,6.7,7.0,,28.1,28.2,25.3,3.9,4.0,1.4,61.4,60.9,73.3
+Sindh,Karachi Division,Karachi East,7.6,7.8,2.9,21.3,22.1,7.4,3.5,3.5,3.6,67.6,66.5,86.1
+Sindh,Karachi Division,Karachi South,3.6,3.5,6.8,34.8,35.5,11.5,3.8,3.9,,57.7,57.1,81.7
+Sindh,Karachi Division,Karachi West,2.6,2.7,,26.6,27.3,6.1,6.4,6.0,19.7,64.4,64.0,74.2
+Sindh,Karachi Division,Korangi,4.0,4.2,,32.9,33.4,22.6,2.0,1.9,5.0,61.1,60.6,72.4
+Sindh,Karachi Division,Malir,2.5,2.7,,30.5,32.5,2.6,7.8,4.5,53.7,59.2,60.3,43.7
+Sindh,Larkana Division,Jacobabad,0.6,0.7,,45.4,55.9,6.2,29.6,15.4,82.3,24.4,27.9,11.5
+Sindh,Larkana Division,Kashmore,0.4,0.6,,29.1,46.3,4.3,50.3,23.3,88.9,20.3,29.7,6.8
+Sindh,Larkana Division,Larkana,0.3,0.4,,30.7,35.4,14.2,23.0,12.9,58.9,46.0,51.4,26.9
+Sindh,Larkana Division,Qambar Shahdadkot,,,,35.5,45.8,5.2,38.5,23.3,83.4,26.0,30.9,11.4
+Sindh,Larkana Division,Shikarpur,0.1,0.1,,33.0,42.3,6.0,35.3,18.4,84.3,31.7,39.2,9.7
+Sindh,Mirpurkhas Division,Mirpur Khas,0.3,0.4,,40.3,49.9,10.1,24.6,10.5,69.3,34.8,39.2,20.6
+Sindh,Mirpurkhas Division,Tharparkar,0.7,0.7,0.7,46.6,53.2,13.1,17.8,7.4,70.0,34.9,38.6,16.2
+Sindh,Mirpurkhas Division,Umer Kot,0.9,1.3,,33.2,43.6,5.2,24.4,11.6,58.5,41.6,43.5,36.3
+Sindh,Shaheed Benazirabad Division,Naushahro Feroze,0.2,0.2,,36.9,40.1,6.3,14.8,9.8,62.4,48.1,49.9,31.3
+Sindh,Shaheed Benazirabad Division,Sanghar,1.3,1.8,,35.7,42.9,14.5,23.1,12.5,54.6,39.8,42.8,30.9
+Sindh,Shaheed Benazirabad Division,Shaheed Benazirabad,1.2,1.5,,34.5,40.0,16.9,23.5,15.6,48.7,40.8,42.8,34.4
+Sindh,Sukkur Division,Ghotki,0.6,0.8,,32.8,38.7,15.3,28.3,14.8,68.4,38.3,45.7,16.2
+Sindh,Sukkur Division,Khairpur,,,,32.8,37.9,13.6,19.3,10.6,51.5,47.9,51.4,34.9
+Sindh,Sukkur Division,Sukkur,1.3,1.4,0.7,29.3,33.7,12.6,22.7,13.2,58.6,46.8,51.7,28.2
